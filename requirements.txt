@@ -1,0 +1,14 @@
+# GUI Framework
+flet>=0.21.0
+
+# Embedded Browser for Login
+pywebview>=5.0
+
+# HTTP Client
+httpx>=0.27.0
+
+# Packaging (optional, for building .exe)
+pyinstaller>=6.0
+
+# Original dependencies (kept for compatibility)
+playwright
